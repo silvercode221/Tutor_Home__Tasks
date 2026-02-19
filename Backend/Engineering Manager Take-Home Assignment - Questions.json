@@ -1,0 +1,148 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "question_text": "A large adult is teaching a small child to ice skate. The adult has five times the mass of the child. They stand facing each other on the ice and push against each other to coast backwards. Which of the following best describes the force of the adult on the child, the force of the child on the adult, and their initial velocities?",
+      "choices": {
+        "A": "The forces form an action-reaction pair, and the child velocity is five times the velocity of the adult and in the opposite direction.",
+        "B": "The forces form an action-reaction pair, and the adult velocity is five times the velocity of the child and in the opposite direction.",
+        "C": "The forces do not form an action-reaction pair, and the child velocity is five times the velocity of the adult and in the opposite direction.",
+        "D": "The forces form an action-reaction pair, and the adult and child coast away at velocities that are equal in magnitude but opposite in direction."
+      },
+      "correct_answer": "A",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law",
+        "MCAT/Physics/Dynamics/Newton's Third Law"
+      ]
+    },
+    {
+      "question_number": 2,
+      "question_text": "Under the action of a certain constant net force, an object of mass 2 kg travels in a straight line with a constant acceleration of 4 m/s^2. If this same net force is applied to an object with four times the mass, the acceleration will be:",
+      "choices": {
+        "A": "0.5 m/s^2",
+        "B": "2.0 m/s^2",
+        "C": "1.0 m/s^2",
+        "D": "0.25 m/s^2"
+      },
+      "correct_answer": "C",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law"
+      ]
+    },
+    {
+      "question_number": 3,
+      "question_text": "A force of 1 dyne will cause an object of mass 1 gram to accelerate at 1 cm/s^2; therefore, 1 dyne is equal to x newtons. What is x?",
+      "choices": {
+        "A": "10^-5",
+        "B": "10^5",
+        "C": "10^-1",
+        "D": "10"
+      },
+      "correct_answer": "A",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law"
+      ]
+    },
+    {
+      "question_number": 4,
+      "question_text": "A hockey puck slides on a surface of frictionless ice. If the mass of the puck is 250 grams, and it moves in a straight line with a constant velocity of 4 m/s, find the net force acting on the puck.",
+      "choices": {
+        "A": "0 N",
+        "B": "62.5 N",
+        "C": "1000 N",
+        "D": "1 N"
+      },
+      "correct_answer": "A",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's First Law"
+      ]
+    },
+    {
+      "question_number": 5,
+      "question_text": "Two oppositely directed horizontal forces, F1 and F2, act on a block (of mass 3 kg) which can slide on a frictionless table. F1 has magnitude 8 N, and F2 has magnitude 20 N. If the block starts from rest, find its speed after 4 seconds.",
+      "choices": {
+        "A": "8 m/s",
+        "B": "12 m/s",
+        "C": "4 m/s",
+        "D": "16 m/s"
+      },
+      "correct_answer": "D",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law",
+        "MCAT/Physics/Kinematics/Acceleration"
+      ]
+    },
+    {
+      "question_number": 6,
+      "question_text": "An object is accelerated from rest to a final speed v in t seconds by a constant net force F. If we wish to accelerate this object to the same final speed in 2t seconds, then:",
+      "choices": {
+        "A": "the acceleration will be halved, but the force should stay the same.",
+        "B": "the acceleration will remain the same, but the force should be halved.",
+        "C": "the acceleration will double, but the force should be halved.",
+        "D": "the acceleration will be halved, and the magnitude of the force should also be halved."
+      },
+      "correct_answer": "D",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law",
+        "MCAT/Physics/Kinematics/Acceleration"
+      ]
+    },
+    {
+      "question_number": 7,
+      "question_text": "An object is being acted upon by two (and only two) external forces, F1 and F2. If the object has a nonzero acceleration, which one of the following must be true?",
+      "choices": {
+        "A": "The sum F1 + F2 is not zero.",
+        "B": "The object cannot move at constant speed.",
+        "C": "The magnitude of F1 can’t equal the magnitude of F2.",
+        "D": "The forces F1 and F2 have the same line of action."
+      },
+      "correct_answer": "A",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law"
+      ]
+    },
+    {
+      "question_number": 8,
+      "question_text": "An object is moving on a flat surface and is being acted upon by a net nonzero force F parallel to the surface. The direction of the object’s motion is:",
+      "choices": {
+        "A": "at a 45° angle to the direction of F.",
+        "B": "the same as the direction of F.",
+        "C": "perpendicular to the direction of F.",
+        "D": "impossible to determine from the information given."
+      },
+      "correct_answer": "D",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law",
+        "MCAT/Physics/Kinematics/Acceleration"
+      ]
+    },
+    {
+      "question_number": 9,
+      "question_text": "Two bodies of different masses are subjected to identical forces. Compared to the body with smaller mass, the body with greater mass will experience:",
+      "choices": {
+        "A": "greater acceleration, because the product of mass and acceleration will be greater.",
+        "B": "less acceleration, because the product of mass and acceleration will be smaller.",
+        "C": "greater acceleration, because the ratio of force to mass will be larger.",
+        "D": "less acceleration, because the ratio of force to mass will be smaller."
+      },
+      "correct_answer": "D",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law"
+      ]
+    },
+    {
+      "question_number": 10,
+      "question_text": "A 40-kg crate is being pulled along a frictionless surface by a force of magnitude 140 N that makes an angle of 30° with the horizontal. What is the acceleration of the crate?",
+      "choices": {
+        "A": "3 m/s^2",
+        "B": "2.5 m/s^2",
+        "C": "2 m/s^2",
+        "D": "1.75 m/s^2"
+      },
+      "correct_answer": "A",
+      "concepts_tested": [
+        "MCAT/Physics/Dynamics/Newton's Second Law"
+      ]
+    }
+  ]
+}
